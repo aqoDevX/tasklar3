@@ -1,0 +1,4 @@
+C:\Users\user\Desktop\back end  vs\tasklar 2\tasklar 2\obj\Debug\net8.0\tasklar 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\back end  vs\tasklar 2\tasklar 2\obj\Debug\net8.0\tasklar 2.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\back end  vs\tasklar 2\tasklar 2\obj\Debug\net8.0\tasklar 2.AssemblyInfo.cs
+C:\Users\user\Desktop\back end  vs\tasklar 2\tasklar 2\obj\Debug\net8.0\tasklar 2.csproj.CoreCompileInputs.cache
